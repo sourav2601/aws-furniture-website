@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Holt & Byrne — Modern furniture for modern living</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700;800;900&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ================= NAV ================= -->
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a href="#top" class="logo">Holt&nbsp;&amp;&nbsp;Byrne</a>
+
+    <nav class="main-nav" id="mainNav">
+      <a href="#collection">Shop</a>
+      <a href="#new-arrivals">New Arrivals</a>
+      <a href="#why">About</a>
+      <a href="#process">Journal</a>
+      <a href="#contact">Contact</a>
+    </nav>
+
+    <div class="header-actions">
+      <button class="icon-btn" aria-label="Search">
+        <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.35-4.35"/></svg>
+      </button>
+      <button class="cart-btn" id="cartBtn" aria-label="View cart">
+        <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 4h2l2.4 12.2a2 2 0 0 0 2 1.6h7.6a2 2 0 0 0 2-1.6L21 8H6"/><circle cx="9.5" cy="20.5" r="1.2"/><circle cx="17.5" cy="20.5" r="1.2"/></svg>
+        <span id="cartCount">0</span>
+      </button>
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- ================= HERO ================= -->
+  <section class="hero">
+    <div class="wrap hero-inner">
+      <p class="eyebrow">Holt &amp; Byrne — Est. Hudson Valley</p>
+      <h1>Modern furniture<br>for modern living</h1>
+      <p class="hero-sub">Solid timber, hand finishes, and a decade of pieces built to outlast the trends around them.</p>
+      <a href="#collection" class="btn btn-dark">Shop now</a>
+    </div>
+
+    <div class="hero-photo">
+      <img src="https://images.unsplash.com/photo-1583847268964-b28dc8f51f92?auto=format&amp;fit=crop&amp;w=1600&amp;q=80" alt="Living room with sofa, armchairs and a wooden coffee table">
+
+      <button class="price-chip" style="top:14%; left:10%;">
+        <span class="dot"></span>$234
+      </button>
+      <button class="price-chip" style="top:20%; right:12%;">
+        <span class="dot"></span>$199
+      </button>
+      <button class="price-chip" style="bottom:20%; left:44%;">
+        <span class="dot"></span>$499
+      </button>
+      <button class="price-chip" style="bottom:10%; right:22%;">
+        <span class="dot"></span>$344
+      </button>
+    </div>
+  </section>
+
+  <!-- ================= NEW ARRIVALS ================= -->
+  <section class="new-arrivals wrap" id="new-arrivals">
+    <div class="section-head center">
+      <h2>New arrivals</h2>
+      <p>We source only the finest materials and work with skilled artisans to craft pieces that stand the test of time.</p>
+    </div>
+
+    <div class="arrivals-grid">
+      <figure class="arrival-card">
+        <img src="https://images.unsplash.com/photo-1573866926487-a1865558a9cf?auto=format&amp;fit=crop&amp;w=700&amp;q=80" alt="Brown leather Chesterfield armchair">
+        <figcaption>Chesterfield Armchair</figcaption>
+      </figure>
+      <figure class="arrival-card">
+        <img src="https://images.unsplash.com/photo-1759722666772-06cf3bcc153c?auto=format&amp;fit=crop&amp;w=700&amp;q=80" alt="Round wooden side table beside a rocking chair">
+        <figcaption>Rustic Side Table</figcaption>
+      </figure>
+      <figure class="arrival-card">
+        <img src="https://images.unsplash.com/photo-1683582448281-fb82b0fd803b?auto=format&amp;fit=crop&amp;w=700&amp;q=80" alt="Wooden desk and chair in a home office">
+        <figcaption>Loom Writing Desk</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- ================= COLLECTION GRID ================= -->
+  <section class="collection wrap" id="collection">
+    <div class="section-head">
+      <h2>The collection</h2>
+      <p>Twelve pieces, one workshop.</p>
+    </div>
+
+    <div class="filters" id="filters">
+      <button class="filter-btn active" data-filter="all">All</button>
+      <button class="filter-btn" data-filter="seating">Seating</button>
+      <button class="filter-btn" data-filter="tables">Tables &amp; storage</button>
+      <button class="filter-btn" data-filter="outdoor">Outdoor</button>
+      <button class="filter-btn" data-filter="bedroom">Bedroom</button>
+    </div>
+
+    <div class="product-grid" id="productGrid"><!-- injected by script.js --></div>
+
+    <div class="see-all-wrap">
+      <button class="btn btn-outline" id="seeAllBtn">See all pieces</button>
+    </div>
+  </section>
+
+  <!-- ================= STYLE MEETS COMFORT ================= -->
+  <section class="style-comfort wrap">
+    <div class="style-copy">
+      <h2>Style meets<br>comfort</h2>
+      <p>With years of experience in the furniture industry, our team is dedicated to sourcing and crafting pieces that combine functionality with aesthetic appeal — from modern minimalism to timeless classics.</p>
+      <div class="stat-row">
+        <div class="stat">
+          <span class="stat-num">1,200+</span>
+          <span class="stat-label">Unique pieces designed to suit every style</span>
+        </div>
+        <div class="stat">
+          <span class="stat-num">98%</span>
+          <span class="stat-label">Customer satisfaction rate with our products and service</span>
+        </div>
+      </div>
+    </div>
+    <div class="style-photo">
+      <img src="https://images.unsplash.com/photo-1634712282287-14ed57b9cc89?auto=format&amp;fit=crop&amp;w=900&amp;q=80" alt="Blue armchair with a yellow lamp in a bright room">
+    </div>
+  </section>
+
+  <!-- ================= PROCESS ================= -->
+  <section class="process" id="process">
+    <div class="wrap">
+      <div class="section-head light">
+        <h2>From log to living room</h2>
+        <p>Four stages. Nothing skipped.</p>
+      </div>
+      <ol class="steps">
+        <li><span class="step-index">01</span><h3>Select timber</h3><p>We walk the yard and pick boards by grain, not by grade sheet.</p></li>
+        <li><span class="step-index">02</span><h3>Shape &amp; join</h3><p>Mortise-and-tenon, dovetails — no metal fasteners where wood can do the job.</p></li>
+        <li><span class="step-index">03</span><h3>Hand-finish</h3><p>Hand-planed surfaces, oil finishes that feed the grain instead of sealing it.</p></li>
+        <li><span class="step-index">04</span><h3>Deliver &amp; assemble</h3><p>We bring it in, level it, and walk you through the care it'll need.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- ================= QUOTE ================= -->
+  <section class="quote">
+    <div class="wrap">
+      <p>"Ten years in, the dining table still gets compliments — and one wobbly leg they fixed for free in an afternoon."</p>
+      <span>— Priya N., Beacon NY</span>
+    </div>
+  </section>
+
+  <!-- ================= NEWSLETTER / CONTACT ================= -->
+  <section class="contact wrap" id="contact">
+    <div class="contact-grid">
+      <div>
+        <h2>Visit the workshop</h2>
+        <p>118 Kiln Road, Beacon NY — open Thu–Sun, 10 to 5. Or get first look at new pieces before they're listed.</p>
+      </div>
+      <form id="newsletterForm" class="newsletter-form">
+        <label for="email" class="sr-only">Email address</label>
+        <input type="email" id="email" placeholder="you@example.com" required>
+        <button type="submit" class="btn btn-dark">Notify me</button>
+      </form>
+      <p class="form-note" id="formNote" role="status"></p>
+    </div>
+  </section>
+
+</main>
+
+<!-- ================= FOOTER ================= -->
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <span class="logo light">Holt&nbsp;&amp;&nbsp;Byrne</span>
+    <p>&copy; 2026 Holt &amp; Byrne Furniture Co. Made in the Hudson Valley.</p>
+  </div>
+</footer>
+
+<div class="toast" id="toast"></div>
+
+<script src="script.js"></script>
+</body>
+</html>
