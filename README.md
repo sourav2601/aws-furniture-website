@@ -43,9 +43,9 @@ Furniture Website
 8. Deployed the HTML, CSS and JavaScript files to the Nginx web directory.
 9. Verified the website through the EC2 public IP.
 
-## Live Website
+## Live Demo
 
-http://32.192.24.247
+Deployed on AWS EC2
 
 ## Project Structure
 
