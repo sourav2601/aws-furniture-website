@@ -17,6 +17,8 @@ A static furniture e-commerce frontend deployed on an Amazon EC2 Linux server us
 
 ## AWS Architecture
 
+![AWS Architecture](architecture.png)
+
 Internet
 ↓
 Internet Gateway
